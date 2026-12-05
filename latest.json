@@ -1,14 +1,14 @@
 {
   "product": "Nexora MSME ERP",
   "desktop": {
-    "version": "2.50.49",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.49/Nexora-MSME-ERP-Setup-2.50.49.exe",
-    "sha256": "edeb1fa22c0339436892120c2da2d2b64ad6df15ba38e30188bd3672a060e067",
-    "sizeBytes": 123473065,
-    "notes": "A computer back after days gets in by itself: the lock screen keeps asking Nexora's service while it wakes up.",
-    "publishedAt": "2026-12-05T14:55:26.886Z",
-    "sig": "MEUCIB7Y7Pv9JKtPrNn7jvbCugiR4wzx8iu4JLvH33SsmiYeAiEA4YBuiu+npO9SC+No4WtY3/qyPINJbdMzNqBUifXxY04=",
-    "sig2": "MEUCIHMHhVhEr2oCYuoIdIuUMqDO1t/gUMRQ0O+DaqboStJLAiEA/jWIljTUIWqM4zIwW9WjkIUeelc3iw6ONjp+n4NDyrg="
+    "version": "2.50.50",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.50/Nexora-MSME-ERP-Setup-2.50.50.exe",
+    "sha256": "18a36930cab0de15534beb50ba03e5921afb14dbc7dd832bc97683b30d4b26eb",
+    "sizeBytes": 123473798,
+    "notes": "Updates open on the lock screen: Help → Updates, the green chip and an Updates button show the update there, so a computer that cannot sign in can still take it.",
+    "publishedAt": "2026-12-05T15:26:30.212Z",
+    "sig": "MEQCIGkD6JnAEcsqepqeQGmTCVIhtgU9GdATXZlx7ilcGg3qAiAspilvuUZAQrhTzfgPqPaaZ44hP29qi2Gmn2CuTeBu9w==",
+    "sig2": "MEYCIQCyEgptAob8HOprpMYoJqAhbGpb/dy9L4UzpO2rIStiwQIhALy9oySq/Y7WZfHd7+r1de/ic/1Qgo77cvYJg1BXHw1U"
   },
-  "updatedAt": "2026-12-05T14:55:26.886Z"
+  "updatedAt": "2026-12-05T15:26:30.212Z"
 }
