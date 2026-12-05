@@ -1,14 +1,14 @@
 {
   "product": "Nexora MSME ERP",
   "desktop": {
-    "version": "2.50.50",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.50/Nexora-MSME-ERP-Setup-2.50.50.exe",
-    "sha256": "18a36930cab0de15534beb50ba03e5921afb14dbc7dd832bc97683b30d4b26eb",
-    "sizeBytes": 123473798,
-    "notes": "Updates open on the lock screen: Help → Updates, the green chip and an Updates button show the update there, so a computer that cannot sign in can still take it.",
-    "publishedAt": "2026-12-05T15:26:30.212Z",
-    "sig": "MEQCIGkD6JnAEcsqepqeQGmTCVIhtgU9GdATXZlx7ilcGg3qAiAspilvuUZAQrhTzfgPqPaaZ44hP29qi2Gmn2CuTeBu9w==",
-    "sig2": "MEYCIQCyEgptAob8HOprpMYoJqAhbGpb/dy9L4UzpO2rIStiwQIhALy9oySq/Y7WZfHd7+r1de/ic/1Qgo77cvYJg1BXHw1U"
+    "version": "2.50.51",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.51/Nexora-MSME-ERP-Setup-2.50.51.exe",
+    "sha256": "66ee72202416b221faf09da461da9c9f29d0fa0345f16e5583aa48f61e9348ae",
+    "sizeBytes": 123474090,
+    "notes": "A computer that was renamed, or changed by a Windows update, is known to Nexora's service again: the lock screen goes by itself.",
+    "publishedAt": "2026-12-05T17:44:34.226Z",
+    "sig": "MEYCIQDPOJcWCVY26pqfjW8pi7zpLqM4HxYuVeQtfRY5S4PsdAIhAINnbeyNZU2CQpQuJvMiNNFdW7J/q+RpV45BJzpXWEVg",
+    "sig2": "MEUCIHOSriSmlE/0k4/7y1x+MwAak7AdNpkrTUW11dbBqmFfAiEAioHhskLo8+lEJNGC4dnsONgLY1Hsz2nsJ4Q0cW16hKU="
   },
-  "updatedAt": "2026-12-05T15:26:30.212Z"
+  "updatedAt": "2026-12-05T17:44:34.226Z"
 }
