@@ -1,14 +1,14 @@
 {
   "product": "Nexora MSME ERP",
   "desktop": {
-    "version": "2.50.51",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.51/Nexora-MSME-ERP-Setup-2.50.51.exe",
-    "sha256": "66ee72202416b221faf09da461da9c9f29d0fa0345f16e5583aa48f61e9348ae",
-    "sizeBytes": 123474090,
-    "notes": "A computer that was renamed, or changed by a Windows update, is known to Nexora's service again: the lock screen goes by itself.",
-    "publishedAt": "2026-12-05T17:44:34.226Z",
-    "sig": "MEYCIQDPOJcWCVY26pqfjW8pi7zpLqM4HxYuVeQtfRY5S4PsdAIhAINnbeyNZU2CQpQuJvMiNNFdW7J/q+RpV45BJzpXWEVg",
-    "sig2": "MEUCIHOSriSmlE/0k4/7y1x+MwAak7AdNpkrTUW11dbBqmFfAiEAioHhskLo8+lEJNGC4dnsONgLY1Hsz2nsJ4Q0cW16hKU="
+    "version": "2.50.52",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.52/Nexora-MSME-ERP-Setup-2.50.52.exe",
+    "sha256": "9a8f45a3af5139cd3e2271db68a9cd3f6098b879b0a17e216f01c09a3a45c756",
+    "sizeBytes": 123507853,
+    "notes": "Web version: use Nexora MSME ERP in a browser too (company id + passcode + name + PIN, approved once by your administrator); stronger sign-in limits and security; register a new company from the web.",
+    "publishedAt": "2026-12-11T08:35:23.873Z",
+    "sig": "MEUCIQCUOSY5ElxuEUFtpGeqyfUm+HoES1B973OgQqdXBtgYxwIgJoynshx+x35e8gWFeOoV9C8LtRw1UAP37pzBTWwHL80=",
+    "sig2": "MEUCIBABa6Hpm5qj68hRdcdI1aNUyIBG9cfVK8XgKGnEfRXJAiEAsYNKJqbD2z5cu44ZW+ZCdnN4vXcT4tdYwhzYEOTfQ3s="
   },
-  "updatedAt": "2026-12-05T17:44:34.226Z"
+  "updatedAt": "2026-12-11T08:35:23.873Z"
 }
