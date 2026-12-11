@@ -1,14 +1,14 @@
 {
   "product": "Nexora MSME ERP",
   "desktop": {
-    "version": "2.50.54",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.54/Nexora-MSME-ERP-Setup-2.50.54.exe",
-    "sha256": "816a41828489fb1d0d0337c1e25ea8d41aa4a06bc0de51054db1f8e33e29579e",
-    "sizeBytes": 123525523,
-    "notes": "Production order prints for Tape, Fabric, Lamination and Finishing with each stage's specification; an editable Expected bags / metres on the production order; tidier minimised windows and small fixes.",
-    "publishedAt": "2026-12-11T13:18:14.988Z",
-    "sig": "MEQCIDKaTZAQNfxp4Qh9PFEU3HrO3rkJ5d7dtyav8MKQu9LsAiB1FuaU+Nx3u1b6DE3OU1fe7wYHV76PPvf6+KydQ+E2/A==",
-    "sig2": "MEUCIAstfYnQ8Vl+k+1Hs7SLdeGfR/gDDw60qimixFZO9ZeKAiEAhN7jtaz4SDGg+I0pg+uMPGWA0x/NIMPA+Cod1nKWXU4="
+    "version": "2.50.55",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.55/Nexora-MSME-ERP-Setup-2.50.55.exe",
+    "sha256": "9fd22060a0ce68d524b2f64b0e3411d074e1ba4840055094ce6fd05b6465daeb",
+    "sizeBytes": 123527519,
+    "notes": "An administrator can see the whole licence key in Licence & service after typing their PIN again.",
+    "publishedAt": "2026-12-11T13:57:20.308Z",
+    "sig": "MEYCIQCuOySMzHTdxg54xkwZu7MAEGbh0ZpAL7ne/rbiMTElXAIhALhortymaeXWODjoGdMcNNXMOHiRMO2MRm7DyfEbFk4f",
+    "sig2": "MEUCIQCm3Cgxjw4mNFEg9WhFDVFd1NqBkiKc9d3Qg/TzwBUIPgIgSMGBbgovqPrdMq/XyK87EIRYeE3v5XEuLSO4lSMO6Yk="
   },
-  "updatedAt": "2026-12-11T13:18:14.988Z"
+  "updatedAt": "2026-12-11T13:57:20.308Z"
 }
