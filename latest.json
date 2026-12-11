@@ -1,14 +1,14 @@
 {
   "product": "Nexora MSME ERP",
   "desktop": {
-    "version": "2.50.52",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.52/Nexora-MSME-ERP-Setup-2.50.52.exe",
-    "sha256": "9a8f45a3af5139cd3e2271db68a9cd3f6098b879b0a17e216f01c09a3a45c756",
-    "sizeBytes": 123507853,
-    "notes": "Web version: use Nexora MSME ERP in a browser too (company id + passcode + name + PIN, approved once by your administrator); stronger sign-in limits and security; register a new company from the web.",
-    "publishedAt": "2026-12-11T08:35:23.873Z",
-    "sig": "MEUCIQCUOSY5ElxuEUFtpGeqyfUm+HoES1B973OgQqdXBtgYxwIgJoynshx+x35e8gWFeOoV9C8LtRw1UAP37pzBTWwHL80=",
-    "sig2": "MEUCIBABa6Hpm5qj68hRdcdI1aNUyIBG9cfVK8XgKGnEfRXJAiEAsYNKJqbD2z5cu44ZW+ZCdnN4vXcT4tdYwhzYEOTfQ3s="
+    "version": "2.50.53",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.53/Nexora-MSME-ERP-Setup-2.50.53.exe",
+    "sha256": "c1204b203fd580d501911bc42a87400f3fe6abbc76da29f000fcfe8eeeafe432",
+    "sizeBytes": 123512221,
+    "notes": "An eye on every passcode and PIN box; one mobile number = one company at registration; clearer reasons when the service cannot be reached; fixes from the web version test (cursor after choosing an item, quotation numbers, menu search, warehouse list, dialogs).",
+    "publishedAt": "2026-12-11T10:22:16.937Z",
+    "sig": "MEQCIE4pUvaa9X3+wzrV1yMcSqT+LWY+OaPn07ZtH+fca5AMAiBbxj8ilY4bF0U5S+bxiZ1prVGfje2CA9keG0xspYPvLA==",
+    "sig2": "MEUCIB4hlwO7NjO9KQDpn2/zn3nThPYN9xA79cLRn1XiAVoyAiEAjirQZ/ufOWdzid40FdqJH5dgE2O+m84pXJbXr1ixs6Q="
   },
-  "updatedAt": "2026-12-11T08:35:23.873Z"
+  "updatedAt": "2026-12-11T10:22:16.937Z"
 }
