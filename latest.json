@@ -1,14 +1,14 @@
 {
   "product": "Nexora MSME ERP",
   "desktop": {
-    "version": "2.50.55",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.55/Nexora-MSME-ERP-Setup-2.50.55.exe",
-    "sha256": "9fd22060a0ce68d524b2f64b0e3411d074e1ba4840055094ce6fd05b6465daeb",
-    "sizeBytes": 123527519,
-    "notes": "An administrator can see the whole licence key in Licence & service after typing their PIN again.",
-    "publishedAt": "2026-12-11T13:57:20.308Z",
-    "sig": "MEYCIQCuOySMzHTdxg54xkwZu7MAEGbh0ZpAL7ne/rbiMTElXAIhALhortymaeXWODjoGdMcNNXMOHiRMO2MRm7DyfEbFk4f",
-    "sig2": "MEUCIQCm3Cgxjw4mNFEg9WhFDVFd1NqBkiKc9d3Qg/TzwBUIPgIgSMGBbgovqPrdMq/XyK87EIRYeE3v5XEuLSO4lSMO6Yk="
+    "version": "2.50.56",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.56/Nexora-MSME-ERP-Setup-2.50.56.exe",
+    "sha256": "7ad0df9bc8c127e6f27ed624611c1abb80cb72844bc096ac025d8923b4fd0118",
+    "sizeBytes": 123527195,
+    "notes": "Document search (Ctrl+Shift+D) finds by a customer's, vendor's or product's name too — its documents, the document number ascending, then the name.",
+    "publishedAt": "2026-12-13T06:41:02.831Z",
+    "sig": "MEUCIAWM4UdygiQbZH+YlX2jVgT4RbGxz9BwbpoZBriQ4lymAiEAlKO4rxNfvvyN56T1Poe+wnIikft2dSpAyEHgp3F3MaM=",
+    "sig2": "MEUCIQDCwzAZHYXiRe4z/onaDiRu6JUynK2cCzbIJL2icwk8IwIgIxgzh2gBJ3LSnDeJw924n2Rgk3g+CQXD4aIAx2Y6CgI="
   },
-  "updatedAt": "2026-12-11T13:57:20.308Z"
+  "updatedAt": "2026-12-13T06:41:02.831Z"
 }
