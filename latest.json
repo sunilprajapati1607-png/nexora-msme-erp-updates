@@ -1,14 +1,14 @@
 {
   "product": "Nexora MSME ERP",
   "desktop": {
-    "version": "2.50.56",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.56/Nexora-MSME-ERP-Setup-2.50.56.exe",
-    "sha256": "7ad0df9bc8c127e6f27ed624611c1abb80cb72844bc096ac025d8923b4fd0118",
-    "sizeBytes": 123527195,
-    "notes": "Document search (Ctrl+Shift+D) finds by a customer's, vendor's or product's name too — its documents, the document number ascending, then the name.",
-    "publishedAt": "2026-12-13T06:41:02.831Z",
-    "sig": "MEUCIAWM4UdygiQbZH+YlX2jVgT4RbGxz9BwbpoZBriQ4lymAiEAlKO4rxNfvvyN56T1Poe+wnIikft2dSpAyEHgp3F3MaM=",
-    "sig2": "MEUCIQDCwzAZHYXiRe4z/onaDiRu6JUynK2cCzbIJL2icwk8IwIgIxgzh2gBJ3LSnDeJw924n2Rgk3g+CQXD4aIAx2Y6CgI="
+    "version": "2.50.57",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.57/Nexora-MSME-ERP-Setup-2.50.57.exe",
+    "sha256": "f1b160bca6159c7bf35de2b8bcceb171e928423153508e91e57ea232d3d43776",
+    "sizeBytes": 123528893,
+    "notes": "Item search (Ctrl+Shift+F) finds by the specification and Item UDFs too: 10x10 mesh, with liner, 70 gsm, a UDF's value.",
+    "publishedAt": "2026-12-13T07:10:34.805Z",
+    "sig": "MEUCIQCF/e9TquO+SWafpul1saKcsToDqZHzWEoOl1IMR5+VQAIgVJoU4lezRWPuGckSs8vQ+rpS4mqi5gmS1z4kp8nh+Qo=",
+    "sig2": "MEUCIQDmgcovSkQ4V3+c+l/rg6rxvG/vZnzl6L3ZoycssFTzTAIgIGrYYqooO2z7DhSSR5J8S5vdkBgxU/rqJgQW38BFrjw="
   },
-  "updatedAt": "2026-12-13T06:41:02.831Z"
+  "updatedAt": "2026-12-13T07:10:34.805Z"
 }
