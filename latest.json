@@ -1,14 +1,14 @@
 {
   "product": "Nexora MSME ERP",
   "desktop": {
-    "version": "2.50.59",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.59/Nexora-MSME-ERP-Setup-2.50.59.exe",
-    "sha256": "ad8a4693c82d9c51bd52d609d76b5088468363b5090c0f83fb6b29ce73e46c21",
-    "sizeBytes": 123544026,
-    "notes": "PO: kg and the second unit (MTR, BAG) fill each other; a GRPO takes the net received (less than the PO) with its batches; Force close a PO with nothing or part received; kg and the second unit fill each other in every window.",
-    "publishedAt": "2026-12-14T07:13:13.102Z",
-    "sig": "MEQCIA95rMTUYhKQbP7wp4ll+E52jN0YRsAVDHLcZJSIhVyjAiBHfc1ur+VxdOGvlM1gTT8GAiJGiSsM5GPOtZz130L0pw==",
-    "sig2": "MEYCIQDhEC/R+tAXscV6WJjRDSssQGzhbP5RnEnxhILkfGAdwQIhAMcyfbvyD2XlWwDWheNqNuOjY/+3frkdDza1+67W9Nxk"
+    "version": "2.50.60",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.60/Nexora-MSME-ERP-Setup-2.50.60.exe",
+    "sha256": "5dbc4e03947b056473af5cd52a864fe7a3d0c4101126f8e497e9c7e6e23b69a4",
+    "sizeBytes": 123570482,
+    "notes": "User guide: Web and Windows application chapter, Before you begin (groups, names, words, batch fields), Full cycle 1-4 step by step, Terms; search the guide and Ask Nexora AI from it.",
+    "publishedAt": "2026-12-14T14:23:50.253Z",
+    "sig": "MEQCIAfi6MrCCycqsCO3YDnyngO+jxZ4zOn/vG00opEVeXf2AiAoSkSwYBb4/UsfxjsYmY0W9ZSo+RsIUEV3mkWzogDZEw==",
+    "sig2": "MEYCIQCUUjq2FRFxDzjW512yjXizrTx5KqNKFi7RxeMmubrqAgIhAI1EiSL8256NPc2U9HVVX/H7E7I5D2yqVFEWNjpYe12H"
   },
-  "updatedAt": "2026-12-14T07:13:13.102Z"
+  "updatedAt": "2026-12-14T14:23:50.253Z"
 }
