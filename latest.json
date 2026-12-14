@@ -1,14 +1,14 @@
 {
   "product": "Nexora MSME ERP",
   "desktop": {
-    "version": "2.50.57",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.57/Nexora-MSME-ERP-Setup-2.50.57.exe",
-    "sha256": "f1b160bca6159c7bf35de2b8bcceb171e928423153508e91e57ea232d3d43776",
-    "sizeBytes": 123528893,
-    "notes": "Item search (Ctrl+Shift+F) finds by the specification and Item UDFs too: 10x10 mesh, with liner, 70 gsm, a UDF's value.",
-    "publishedAt": "2026-12-13T07:10:34.805Z",
-    "sig": "MEUCIQCF/e9TquO+SWafpul1saKcsToDqZHzWEoOl1IMR5+VQAIgVJoU4lezRWPuGckSs8vQ+rpS4mqi5gmS1z4kp8nh+Qo=",
-    "sig2": "MEUCIQDmgcovSkQ4V3+c+l/rg6rxvG/vZnzl6L3ZoycssFTzTAIgIGrYYqooO2z7DhSSR5J8S5vdkBgxU/rqJgQW38BFrjw="
+    "version": "2.50.59",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.59/Nexora-MSME-ERP-Setup-2.50.59.exe",
+    "sha256": "ad8a4693c82d9c51bd52d609d76b5088468363b5090c0f83fb6b29ce73e46c21",
+    "sizeBytes": 123544026,
+    "notes": "PO: kg and the second unit (MTR, BAG) fill each other; a GRPO takes the net received (less than the PO) with its batches; Force close a PO with nothing or part received; kg and the second unit fill each other in every window.",
+    "publishedAt": "2026-12-14T07:13:13.102Z",
+    "sig": "MEQCIA95rMTUYhKQbP7wp4ll+E52jN0YRsAVDHLcZJSIhVyjAiBHfc1ur+VxdOGvlM1gTT8GAiJGiSsM5GPOtZz130L0pw==",
+    "sig2": "MEYCIQDhEC/R+tAXscV6WJjRDSssQGzhbP5RnEnxhILkfGAdwQIhAMcyfbvyD2XlWwDWheNqNuOjY/+3frkdDza1+67W9Nxk"
   },
-  "updatedAt": "2026-12-13T07:10:34.805Z"
+  "updatedAt": "2026-12-14T07:13:13.102Z"
 }
