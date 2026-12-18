@@ -1,14 +1,14 @@
 {
   "product": "Nexora MSME ERP",
   "desktop": {
-    "version": "2.50.60",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.60/Nexora-MSME-ERP-Setup-2.50.60.exe",
-    "sha256": "5dbc4e03947b056473af5cd52a864fe7a3d0c4101126f8e497e9c7e6e23b69a4",
-    "sizeBytes": 123570482,
-    "notes": "User guide: Web and Windows application chapter, Before you begin (groups, names, words, batch fields), Full cycle 1-4 step by step, Terms; search the guide and Ask Nexora AI from it.",
-    "publishedAt": "2026-12-14T14:23:50.253Z",
-    "sig": "MEQCIAfi6MrCCycqsCO3YDnyngO+jxZ4zOn/vG00opEVeXf2AiAoSkSwYBb4/UsfxjsYmY0W9ZSo+RsIUEV3mkWzogDZEw==",
-    "sig2": "MEYCIQCUUjq2FRFxDzjW512yjXizrTx5KqNKFi7RxeMmubrqAgIhAI1EiSL8256NPc2U9HVVX/H7E7I5D2yqVFEWNjpYe12H"
+    "version": "2.50.61",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.61/Nexora-MSME-ERP-Setup-2.50.61.exe",
+    "sha256": "eb13bdeff27eb0ed41ec91d075cd28cf98f0f3e311eea1cd2006ef1f3ef185fe",
+    "sizeBytes": 123578801,
+    "notes": "Form Settings: drag a row by a finger or a pen too (touch screens, tablets). Batches: the second unit shown once for an untouched batch. Plans close a module in the application.",
+    "publishedAt": "2026-12-18T14:19:02.038Z",
+    "sig": "MEUCICplt8cLDTnGAH5qve2DxdTmIu8J1B+Xw/wnWrbEBrJEAiEAzRNW7x76g8xwuBwQeOVZDWF1eYlX6DGW5LOvc2S9qzE=",
+    "sig2": "MEYCIQCB8YM4vhx7Dbeuv9fwYc/zydBUra1MMvHRFa3ZbkVciQIhAKwJk//wQdx2nEZYIt3H7xlllt+RSvT3WBK+U6qrXySU"
   },
-  "updatedAt": "2026-12-14T14:23:50.253Z"
+  "updatedAt": "2026-12-18T14:19:02.038Z"
 }
