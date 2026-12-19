@@ -1,14 +1,14 @@
 {
   "product": "Nexora MSME ERP",
   "desktop": {
-    "version": "2.50.62",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.62/Nexora-MSME-ERP-Setup-2.50.62.exe",
-    "sha256": "9c37f39518be710c094385f0aba0e13e942d68800fa3d462a665d650d2b2e7ef",
-    "sizeBytes": 123603911,
-    "notes": "Cylinders add-on for gravure printing: cylinders (customer's, ours as a fixed asset, or charged), folders with shared cylinders, charge and refund credit memo when the agreed quantity is billed. The GSTIN typed at registration now reaches Company Details.",
-    "publishedAt": "2026-12-19T02:02:03.622Z",
-    "sig": "MEYCIQCYxVb2QMKZTB0Nu/KMJkTfOnusoLFJ5q1yb+GHSGWLbwIhAONUXpBBBX5y7YmKUrONhqMW/RSbqVLcc9v216RMI27Q",
-    "sig2": "MEYCIQDdzK+nRdoJ5iXxMMumXqV5owCl+apFrrSZF8/7oStoeQIhAMc/FL4MnUii4ZBLTpUl3f18uPX3Msst2hfC58x8OnSi"
+    "version": "2.50.63",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.63/Nexora-MSME-ERP-Setup-2.50.63.exe",
+    "sha256": "f487baf460532ab553706fd140a89b25a67bb0c375ae893547ce116ad3868c4b",
+    "sizeBytes": 123611556,
+    "notes": "Stock ageing in the age bands you type (Reports > Inventory); the Nexora AI live logo; reminder box shows the Net due; print preview title and Bank Reconciliation columns; Discount allowed / received in the chart; production receipt resources and cost line put right.",
+    "publishedAt": "2026-12-19T07:59:09.900Z",
+    "sig": "MEQCID3rolTKbZOs+c7xOCdxik6xEBV20M3zqbJFb9rb1RY/AiBNU/nG6PD6VupCL22Pz9VTDKXoHuTK73Yjv6emasJYJw==",
+    "sig2": "MEUCIQCiVhOB0rPK5IiFyPTGP2jcTtqsNWM+/ikgL/cQTJxBUAIgXnA3lmXBqQlPUaYHF9saFqxP+X4OUiPVW2h11c7Kc+o="
   },
-  "updatedAt": "2026-12-19T02:02:03.622Z"
+  "updatedAt": "2026-12-19T07:59:09.900Z"
 }
