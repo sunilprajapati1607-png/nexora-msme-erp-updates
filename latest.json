@@ -1,14 +1,14 @@
 {
   "product": "Nexora MSME ERP",
   "desktop": {
-    "version": "2.50.61",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.61/Nexora-MSME-ERP-Setup-2.50.61.exe",
-    "sha256": "eb13bdeff27eb0ed41ec91d075cd28cf98f0f3e311eea1cd2006ef1f3ef185fe",
-    "sizeBytes": 123578801,
-    "notes": "Form Settings: drag a row by a finger or a pen too (touch screens, tablets). Batches: the second unit shown once for an untouched batch. Plans close a module in the application.",
-    "publishedAt": "2026-12-18T14:19:02.038Z",
-    "sig": "MEUCICplt8cLDTnGAH5qve2DxdTmIu8J1B+Xw/wnWrbEBrJEAiEAzRNW7x76g8xwuBwQeOVZDWF1eYlX6DGW5LOvc2S9qzE=",
-    "sig2": "MEYCIQCB8YM4vhx7Dbeuv9fwYc/zydBUra1MMvHRFa3ZbkVciQIhAKwJk//wQdx2nEZYIt3H7xlllt+RSvT3WBK+U6qrXySU"
+    "version": "2.50.62",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.62/Nexora-MSME-ERP-Setup-2.50.62.exe",
+    "sha256": "9c37f39518be710c094385f0aba0e13e942d68800fa3d462a665d650d2b2e7ef",
+    "sizeBytes": 123603911,
+    "notes": "Cylinders add-on for gravure printing: cylinders (customer's, ours as a fixed asset, or charged), folders with shared cylinders, charge and refund credit memo when the agreed quantity is billed. The GSTIN typed at registration now reaches Company Details.",
+    "publishedAt": "2026-12-19T02:02:03.622Z",
+    "sig": "MEYCIQCYxVb2QMKZTB0Nu/KMJkTfOnusoLFJ5q1yb+GHSGWLbwIhAONUXpBBBX5y7YmKUrONhqMW/RSbqVLcc9v216RMI27Q",
+    "sig2": "MEYCIQDdzK+nRdoJ5iXxMMumXqV5owCl+apFrrSZF8/7oStoeQIhAMc/FL4MnUii4ZBLTpUl3f18uPX3Msst2hfC58x8OnSi"
   },
-  "updatedAt": "2026-12-18T14:19:02.038Z"
+  "updatedAt": "2026-12-19T02:02:03.622Z"
 }
