@@ -1,14 +1,14 @@
 {
   "product": "Nexora MSME ERP",
   "desktop": {
-    "version": "2.50.63",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.63/Nexora-MSME-ERP-Setup-2.50.63.exe",
-    "sha256": "f487baf460532ab553706fd140a89b25a67bb0c375ae893547ce116ad3868c4b",
-    "sizeBytes": 123611556,
-    "notes": "Stock ageing in the age bands you type (Reports > Inventory); the Nexora AI live logo; reminder box shows the Net due; print preview title and Bank Reconciliation columns; Discount allowed / received in the chart; production receipt resources and cost line put right.",
-    "publishedAt": "2026-12-19T07:59:09.900Z",
-    "sig": "MEQCID3rolTKbZOs+c7xOCdxik6xEBV20M3zqbJFb9rb1RY/AiBNU/nG6PD6VupCL22Pz9VTDKXoHuTK73Yjv6emasJYJw==",
-    "sig2": "MEUCIQCiVhOB0rPK5IiFyPTGP2jcTtqsNWM+/ikgL/cQTJxBUAIgXnA3lmXBqQlPUaYHF9saFqxP+X4OUiPVW2h11c7Kc+o="
+    "version": "2.50.64",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.64/Nexora-MSME-ERP-Setup-2.50.64.exe",
+    "sha256": "2b113a9ac0caa7eed47a4ab5ac39f9beddbedc19e175cee3eca870d0d68828ac",
+    "sizeBytes": 123619601,
+    "notes": "Machine planning in Kg, Mtr or Nos for each process; write a quality's output once from the planner (Not planned - Output); GRPO Make asset takes the goods out of stock into Fixed assets, dated the day it was put to use; Depreciation Book / Tax / Both and the run's true words; Dashboard Top items without services.",
+    "publishedAt": "2026-12-20T08:39:28.361Z",
+    "sig": "MEUCIQD540p1MEfHTIwSUG4k/YB7oyT4IjWtzS6b69stO5M/rwIgM+ZV8N0egCC0DGa90bW5yxw9dPRN6gCX7ky6fkEiv0c=",
+    "sig2": "MEUCIEPt4Eh+Czb2xpxp4fNgb3rUBN1oTXlSGcqlby0xKRBmAiEAsfo5jEs5yNIEB8eIemYrLTvaYSnInlFOptNdISGg+nc="
   },
-  "updatedAt": "2026-12-19T07:59:09.900Z"
+  "updatedAt": "2026-12-20T08:39:28.361Z"
 }
