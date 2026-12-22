@@ -1,14 +1,14 @@
 {
   "product": "Nexora MSME ERP",
   "desktop": {
-    "version": "2.50.66",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.66/Nexora-MSME-ERP-Setup-2.50.66.exe",
-    "sha256": "8d3a3659d98d8eec8ba03f64d76e634f15622fff541e0e1df1b30acbd4d612e4",
-    "sizeBytes": 123622801,
-    "notes": "Nexora AI answers who made or changed which document and when, and the sign-ins; the Nexora AI logo plain beside its name with a screen effect while it thinks; chat kept per company and person on a shared computer; Goods Receipt as the GRPO - the item's whole kg first, then its batches.",
-    "publishedAt": "2026-12-22T04:44:35.880Z",
-    "sig": "MEUCIQDiyjF1+qr6IRsXdczBUST1x6/u1YoVAzyTsytWII7JEgIgQ/VDQhMPKKuyus6xcLPLLqZU3zcx8qzSc8Ufd7vze0Q=",
-    "sig2": "MEUCIQCG1FGmByQkZRMnLWXg5bROMxwnIc5F49Ib0lHeuznGfgIgHI9er5JahG5S8pN56mQUeVW13IOwe3Xxhh9ay07fvxE="
+    "version": "2.50.67",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.67/Nexora-MSME-ERP-Setup-2.50.67.exe",
+    "sha256": "979e71d7bd1d94e3f68836dd88f112ec296005d94ee7c99e6ac654d696822720",
+    "sizeBytes": 123623053,
+    "notes": "After every sign-in, a popup when an update has come: Update now or Later.",
+    "publishedAt": "2026-12-22T06:00:23.324Z",
+    "sig": "MEQCIHhDS5ImB5cFF4Y29cQSBCJjobU7kqVB4eDMWi0Fp+09AiBzl16PsrwrSo6niYkgRx7SJKM/7aBW/ZGJ+iXz9w+5LQ==",
+    "sig2": "MEYCIQC/cNzofc6HYS6lzuDsi8P4UgCfEJW6EN3FLh5+oc2mxQIhAM1DO13wXmEKqiZbka9fLBNJikb3xu3g3yh6RScJnmk/"
   },
-  "updatedAt": "2026-12-22T04:44:35.880Z"
+  "updatedAt": "2026-12-22T06:00:23.324Z"
 }
