@@ -1,14 +1,14 @@
 {
   "product": "Nexora MSME ERP",
   "desktop": {
-    "version": "2.50.64",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.64/Nexora-MSME-ERP-Setup-2.50.64.exe",
-    "sha256": "2b113a9ac0caa7eed47a4ab5ac39f9beddbedc19e175cee3eca870d0d68828ac",
-    "sizeBytes": 123619601,
-    "notes": "Machine planning in Kg, Mtr or Nos for each process; write a quality's output once from the planner (Not planned - Output); GRPO Make asset takes the goods out of stock into Fixed assets, dated the day it was put to use; Depreciation Book / Tax / Both and the run's true words; Dashboard Top items without services.",
-    "publishedAt": "2026-12-20T08:39:28.361Z",
-    "sig": "MEUCIQD540p1MEfHTIwSUG4k/YB7oyT4IjWtzS6b69stO5M/rwIgM+ZV8N0egCC0DGa90bW5yxw9dPRN6gCX7ky6fkEiv0c=",
-    "sig2": "MEUCIEPt4Eh+Czb2xpxp4fNgb3rUBN1oTXlSGcqlby0xKRBmAiEAsfo5jEs5yNIEB8eIemYrLTvaYSnInlFOptNdISGg+nc="
+    "version": "2.50.66",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.66/Nexora-MSME-ERP-Setup-2.50.66.exe",
+    "sha256": "8d3a3659d98d8eec8ba03f64d76e634f15622fff541e0e1df1b30acbd4d612e4",
+    "sizeBytes": 123622801,
+    "notes": "Nexora AI answers who made or changed which document and when, and the sign-ins; the Nexora AI logo plain beside its name with a screen effect while it thinks; chat kept per company and person on a shared computer; Goods Receipt as the GRPO - the item's whole kg first, then its batches.",
+    "publishedAt": "2026-12-22T04:44:35.880Z",
+    "sig": "MEUCIQDiyjF1+qr6IRsXdczBUST1x6/u1YoVAzyTsytWII7JEgIgQ/VDQhMPKKuyus6xcLPLLqZU3zcx8qzSc8Ufd7vze0Q=",
+    "sig2": "MEUCIQCG1FGmByQkZRMnLWXg5bROMxwnIc5F49Ib0lHeuznGfgIgHI9er5JahG5S8pN56mQUeVW13IOwe3Xxhh9ay07fvxE="
   },
-  "updatedAt": "2026-12-20T08:39:28.361Z"
+  "updatedAt": "2026-12-22T04:44:35.880Z"
 }
