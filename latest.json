@@ -1,14 +1,14 @@
 {
   "product": "Nexora MSME ERP",
   "desktop": {
-    "version": "2.50.69",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.69/Nexora-MSME-ERP-Setup-2.50.69.exe",
-    "sha256": "fb4e6822e049f8d79ebf6a465909abfebb30cdd101e06dd6b2cb7e30930b945d",
-    "sizeBytes": 123995282,
-    "notes": "FIBC (jumbo bag), Flexi and Non-woven Calculation add-ons with release to production; the bag, its layers and extras chosen by drawing, a 3D bag with the customer's design; a weight gives the GSM; Woven cost before Save; Cost BOM put right by Nexora AI; sign-in fix",
-    "publishedAt": "2026-12-25T12:21:22.761Z",
-    "sig": "MEQCICHSCTjDVyNeF++pTioopLCZiMWKoYeWKYKR6S65+Rv1AiBeqdHObGkAxMdKnDCWYVjiBA3qzYeKnIa8fcp4WFOyIg==",
-    "sig2": "MEUCIQDXHvlkXBhLkMZ2Y2ZYmWWCMMjBTHag8b9VZJAlle7QkAIgOwtTqv9egQb1a3pic3/FBduOc24LqLqgO4yzezDYbj4="
+    "version": "2.50.71",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.71/Nexora-MSME-ERP-Setup-2.50.71.exe",
+    "sha256": "7f7446390c7be6cdc78d0323fe17a21be08e233392dbd748435c24e36c779c6b",
+    "sizeBytes": 124000261,
+    "notes": "Big lists: a row pressed or Enter just after a search now opens the right record. An administrator signs in from any browser without approval. Customer Guide and Brochure with Flexi, Non-woven and FIBC Calculation.",
+    "publishedAt": "2026-12-25T15:17:41.550Z",
+    "sig": "MEUCIAVBoUrv4NjQcyls6H3Q1LmmL2fVL2BeUSPtsSS5N9RWAiEAoAiQkDkmHOuhKyVUuoHN7WAE98KC5iKOVk0i+YmYmrA=",
+    "sig2": "MEYCIQCVlua5x/BHA0901eStheCW8V6fu7jp1OY7gYJsLAsECgIhAKdOed2hPL7AlJyVWJAVLS/5SZCZe9gcFKR8YT3uxqHr"
   },
-  "updatedAt": "2026-12-25T12:21:22.761Z"
+  "updatedAt": "2026-12-25T15:17:41.550Z"
 }
