@@ -1,14 +1,14 @@
 {
   "product": "Nexora MSME ERP",
   "desktop": {
-    "version": "2.50.72",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.72/Nexora-MSME-ERP-Setup-2.50.72.exe",
-    "sha256": "c07707c11abdb035127194ec96a01f3b6c18cb2bade9008a82ccf111b752404d",
-    "sizeBytes": 124001137,
-    "notes": "Calculations: Tab goes from the drawings (one side / both sides, single / double) to the next box, and the arrow keys choose among them. Big lists: a row pressed just after a search opens.",
-    "publishedAt": "2026-12-25T15:47:06.673Z",
-    "sig": "MEQCIAUy2OtqhSUx8q+dlVXf0C/cHzInN4VOH0QMCPS149orAiAQXKzS8EajfdYZMHyIalhUUtxczZSYz/Wr3Ew/TCFF3Q==",
-    "sig2": "MEUCIQCpa3HMmtgXk9o/jndVxo5wglH+pHl6huAd4wBCIoXhfwIgAYdC+V5PuRv3+ZqfiB3JOBldPNdzAW6mu8vt5/gv3/0="
+    "version": "2.50.73",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.73/Nexora-MSME-ERP-Setup-2.50.73.exe",
+    "sha256": "4e819cfd8e381a920600441561c0c285f87eb77107ab6ff784980955f9b3befb",
+    "sizeBytes": 124002447,
+    "notes": "Stitched bags of 2, 3 and 4 layers can have a back seam: one press in Extras. A back seam on a bag without lamination gives no weight and says why. The menu: Flexi, Non-woven and FIBC Calculation right under Calculation.",
+    "publishedAt": "2026-12-25T17:02:57.745Z",
+    "sig": "MEYCIQCGwHmbbd23/arZQMfJwPqxGgyXOumo1NdZpAaPB3SdMQIhAL8j9RDk6EsSZTDRKDsqDeZDzElvIOhGoIgjRkEB9fSP",
+    "sig2": "MEQCIA0LK5IgPek0855/mGbkF6NzyVXPFWurO2tQhbIZQdjmAiA3GKR9eSaNw568gJxUWXTxbIQ8RQoUXeNMtTEEqHDtrA=="
   },
-  "updatedAt": "2026-12-25T15:47:06.673Z"
+  "updatedAt": "2026-12-25T17:02:57.745Z"
 }
