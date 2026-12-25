@@ -1,14 +1,14 @@
 {
   "product": "Nexora MSME ERP",
   "desktop": {
-    "version": "2.50.73",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.73/Nexora-MSME-ERP-Setup-2.50.73.exe",
-    "sha256": "4e819cfd8e381a920600441561c0c285f87eb77107ab6ff784980955f9b3befb",
-    "sizeBytes": 124002447,
-    "notes": "Stitched bags of 2, 3 and 4 layers can have a back seam: one press in Extras. A back seam on a bag without lamination gives no weight and says why. The menu: Flexi, Non-woven and FIBC Calculation right under Calculation.",
-    "publishedAt": "2026-12-25T17:02:57.745Z",
-    "sig": "MEYCIQCGwHmbbd23/arZQMfJwPqxGgyXOumo1NdZpAaPB3SdMQIhAL8j9RDk6EsSZTDRKDsqDeZDzElvIOhGoIgjRkEB9fSP",
-    "sig2": "MEQCIA0LK5IgPek0855/mGbkF6NzyVXPFWurO2tQhbIZQdjmAiA3GKR9eSaNw568gJxUWXTxbIQ8RQoUXeNMtTEEqHDtrA=="
+    "version": "2.50.74",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.74/Nexora-MSME-ERP-Setup-2.50.74.exe",
+    "sha256": "31d0363e9bf5e3313d890753b67a80f995bc01294b77de3312d17577b5b136f5",
+    "sizeBytes": 124006361,
+    "notes": "Hemming in one place: every stitched bag and every open-mouth block bottom can have it, single or double, stitched or ultrasonic; an ultrasonic hem adds no thread weight.",
+    "publishedAt": "2026-12-25T18:43:00.927Z",
+    "sig": "MEUCIFt65w1vjhONk40tfUa+/frb6fMriUP7ba31Jcvi0aRHAiEAlPCjAomMqHqJJ7a9SQp7RdxxJoANY9d284z/aiC1vlk=",
+    "sig2": "MEUCIArqmSnkY0woQjX5zihCJTNfXjOz7f32Uesmtc8+OPBkAiEA9gaziMMMAX2+FzbBcrX7kPMJ6cLDeyy4BLJnBbx8dSs="
   },
-  "updatedAt": "2026-12-25T17:02:57.745Z"
+  "updatedAt": "2026-12-25T18:43:00.927Z"
 }
