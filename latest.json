@@ -1,14 +1,14 @@
 {
   "product": "Nexora MSME ERP",
   "desktop": {
-    "version": "2.50.76",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.76/Nexora-MSME-ERP-Setup-2.50.76.exe",
-    "sha256": "37483b42ba77c306ff0407768adf543d8a81c71844461c5df018df8c2099ba33",
-    "sizeBytes": 124015678,
-    "notes": "A next-step hint above the action bar: what to do now in the window in front, with a button that does it. It shows for your first seven days; My settings > General brings it back.",
-    "publishedAt": "2026-12-26T05:13:30.491Z",
-    "sig": "MEQCIF3r/e8RzxxG8Xre3PoJi+cafRM0JcW3jt3raorMacOPAiACrIbjCy5HUvQ3lOzWncYPc09g8K69wbblw1BpJ23cxQ==",
-    "sig2": "MEUCIQCVmsEhHINyG/fVzcrEIyEu3DgZhDfxBcxWRjs6Q90xYAIgKF8ENTIVDWkJEtWkNLW38deYIsPSmvwzQhDPrKqg4KY="
+    "version": "2.50.77",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.77/Nexora-MSME-ERP-Setup-2.50.77.exe",
+    "sha256": "fbbf94f0438ca92020b5a9d0ead4bc8ce4394c0e532bed365c6760796791401a",
+    "sizeBytes": 124022294,
+    "notes": "Woven calculation: machine set-up (time and waste), plates and cylinders in the cost, and a new tab Other quantities. All left empty, the cost stays as it was.",
+    "publishedAt": "2026-12-26T07:20:46.548Z",
+    "sig": "MEUCIQDxjm3nsGOM8dfqV+6OnjqvwoStdYaPFL93DnLhacorPQIgTHv/iznTAYOQ+FzdiaNg4nG7TLTfEwwj3sZZPHZQBTs=",
+    "sig2": "MEUCIAkZ+mZIz1Ab2N8zOe3/B8pGl15SOLj3GfV+N+yRwSGTAiEA7RRtbxceMvmMNxxA2G37kKa8Ee81AXIdL0yyFca4FzA="
   },
-  "updatedAt": "2026-12-26T05:13:30.491Z"
+  "updatedAt": "2026-12-26T07:20:46.548Z"
 }
