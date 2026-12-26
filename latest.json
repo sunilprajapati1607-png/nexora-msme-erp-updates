@@ -1,14 +1,14 @@
 {
   "product": "Nexora MSME ERP",
   "desktop": {
-    "version": "2.50.74",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.74/Nexora-MSME-ERP-Setup-2.50.74.exe",
-    "sha256": "31d0363e9bf5e3313d890753b67a80f995bc01294b77de3312d17577b5b136f5",
-    "sizeBytes": 124006361,
-    "notes": "Hemming in one place: every stitched bag and every open-mouth block bottom can have it, single or double, stitched or ultrasonic; an ultrasonic hem adds no thread weight.",
-    "publishedAt": "2026-12-25T18:43:00.927Z",
-    "sig": "MEUCIFt65w1vjhONk40tfUa+/frb6fMriUP7ba31Jcvi0aRHAiEAlPCjAomMqHqJJ7a9SQp7RdxxJoANY9d284z/aiC1vlk=",
-    "sig2": "MEUCIArqmSnkY0woQjX5zihCJTNfXjOz7f32Uesmtc8+OPBkAiEA9gaziMMMAX2+FzbBcrX7kPMJ6cLDeyy4BLJnBbx8dSs="
+    "version": "2.50.75",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.75/Nexora-MSME-ERP-Setup-2.50.75.exe",
+    "sha256": "4b43758eac5fd789a01bcce001529e3cf17736e8dec868cb15d8f7680408353d",
+    "sizeBytes": 124005574,
+    "notes": "A report's print preview stays inside its page; dates and document numbers on a printed report stay whole.",
+    "publishedAt": "2026-12-26T02:50:18.732Z",
+    "sig": "MEQCIEANKaLTxXro0XBSkNx2s8ymcWAIqsFnnN2eTww7jlcsAiA9sQxhQUorTFuZuReVUnqRPgxDSpeHeRiZLSiApGb+2A==",
+    "sig2": "MEUCIQCih+hQBCq6YLLm/g2BHRgqmHmrhYr1YB+swhAE0efduAIgTxthZymzQx6N40GTdGtGBPP4F4xujHWLsnCYW5CPh/g="
   },
-  "updatedAt": "2026-12-25T18:43:00.927Z"
+  "updatedAt": "2026-12-26T02:50:18.732Z"
 }
