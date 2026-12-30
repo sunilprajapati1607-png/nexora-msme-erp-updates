@@ -1,14 +1,14 @@
 {
   "product": "Nexora MSME ERP",
   "desktop": {
-    "version": "2.50.78",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.78/Nexora-MSME-ERP-Setup-2.50.78.exe",
-    "sha256": "f51e17426a959ff29762bd1156feeceba67ae926213847272b9f6a2e2fc49848",
-    "sizeBytes": 124035110,
-    "notes": "Flexi Calculation: a film made in your own blown film plant, by its recipe - its cost beside the bought price, and its own item and BOM at Release. Without a recipe every figure is as it was. The calculator popup stays inside the screen.",
-    "publishedAt": "2026-12-26T17:32:44.228Z",
-    "sig": "MEUCIQDJrLg9f39EHYpwmqZugywzA2sZEfqmtXe5D88t9kh75gIgTl+C+5FpSfBQVMC90XVQCDliomVjnMY/zLomgrRmZtc=",
-    "sig2": "MEUCIE0Umntr3rlMz4Qu/kMMS9i4eR9BpyzkIO2LjBn+fzW8AiEA4edVyhhrClmKYM+omUQnTrxCOMGL3ujoqBecDP8tUXU="
+    "version": "2.50.79",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.79/Nexora-MSME-ERP-Setup-2.50.79.exe",
+    "sha256": "1b7cb7000df8411278e6a7049f6129371cbc0947b45449310af5ffee77bfbbe9",
+    "sizeBytes": 124068627,
+    "notes": "Nexora AI now guides you: a card at the first three openings of every window says what it is for and how to begin, in your own AI language (English, Gujarati or Hindi). Ask how to do something and you get the written steps, the user guide, our video and our YouTube channel. The Flexi, Non-woven and FIBC windows no longer jump when a row is taken out.",
+    "publishedAt": "2026-12-30T11:10:11.436Z",
+    "sig": "MEUCIE7FA3cvV8tJEtdmlsz8ipLGnKOzZYGgfKxBtB2L1C4FAiEA16Gpr/GvJJF1qE1chfcZCS7JT74JzWmyT8QVPvcrI0I=",
+    "sig2": "MEQCIGLZzDAHcF3zzo68/pU86SWecznFxV8k440xyCnYzpQYAiBBzL+uaL6rHySd4IMYFdPWtskSsuuc9yF2DoCJufgreQ=="
   },
-  "updatedAt": "2026-12-26T17:32:44.228Z"
+  "updatedAt": "2026-12-30T11:10:11.436Z"
 }
