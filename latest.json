@@ -1,14 +1,14 @@
 {
   "product": "Nexora MSME ERP",
   "desktop": {
-    "version": "2.50.79",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.79/Nexora-MSME-ERP-Setup-2.50.79.exe",
-    "sha256": "1b7cb7000df8411278e6a7049f6129371cbc0947b45449310af5ffee77bfbbe9",
-    "sizeBytes": 124068627,
-    "notes": "Nexora AI now guides you: a card at the first three openings of every window says what it is for and how to begin, in your own AI language (English, Gujarati or Hindi). Ask how to do something and you get the written steps, the user guide, our video and our YouTube channel. The Flexi, Non-woven and FIBC windows no longer jump when a row is taken out.",
-    "publishedAt": "2026-12-30T11:10:11.436Z",
-    "sig": "MEUCIE7FA3cvV8tJEtdmlsz8ipLGnKOzZYGgfKxBtB2L1C4FAiEA16Gpr/GvJJF1qE1chfcZCS7JT74JzWmyT8QVPvcrI0I=",
-    "sig2": "MEQCIGLZzDAHcF3zzo68/pU86SWecznFxV8k440xyCnYzpQYAiBBzL+uaL6rHySd4IMYFdPWtskSsuuc9yF2DoCJufgreQ=="
+    "version": "2.50.80",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-msme-erp-updates/releases/download/v2.50.80/Nexora-MSME-ERP-Setup-2.50.80.exe",
+    "sha256": "c32059d712a97a1bc8c20cf8fb697c84cb8d3fe3cfac362c303714dd050e5aa4",
+    "sizeBytes": 124084563,
+    "notes": "A foreign name in every master, used and printed as your administrator chooses. Resources copied from Test to Live go onto their processes by themselves, and so into the BOM. A BOM names the processes that have no resource and assigns them in one press.",
+    "publishedAt": "2026-12-31T16:59:50.310Z",
+    "sig": "MEQCIGBlTZbC5yAxf8DGJVLps46dZ7q0QQHVA1KNBjQTu27zAiB6sbtOeyT2FC1HPaBXX2GQoYj8tw8JSOnPkqxp6NTyQg==",
+    "sig2": "MEUCIALwa8E5/IB7qnf/HDa0wE8lPtFFPbs29BavwnmCvnUOAiEA8YKgOtXSxlyMbu4lbm3oC7VLHuYRRTj6aDqHP7lekBo="
   },
-  "updatedAt": "2026-12-30T11:10:11.436Z"
+  "updatedAt": "2026-12-31T16:59:50.310Z"
 }
